@@ -6,4 +6,4 @@ The way we have used node is by running nodemon with a full stack application, i
 
 ### Testing
 
-When writing a test, it's important to really think through what the outcome is. Fully understand the problem. This makes a lot more work for the developer because you are constantly running into bugs. But it can also make it more rewarding, you are fully understanding your code and reaching it's limit versus finding a hackey solution.
+When writing a test, it's important to really think through what the outcome is. Fully understand the problem. This makes a lot more work for the developer because you are constantly running into bugs. But it can also make it more rewarding, you are fully understanding your code and reaching its limit versus finding a hackey solution.
