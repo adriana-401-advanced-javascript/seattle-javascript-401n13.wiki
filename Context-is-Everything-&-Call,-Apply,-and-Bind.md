@@ -12,7 +12,7 @@ context only reaches the current value of this. It is important to track what yo
 
 Joke {
 
-JavaScript makes me want to flip the table and say “Fuck this shit”
+JavaScript makes me want to flip the table and say “F this shit”.
 But I can never be sure what this refers to.
 
 }
