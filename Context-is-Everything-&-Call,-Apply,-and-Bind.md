@@ -9,3 +9,10 @@ Common context problems {
 context only reaches the current value of this. It is important to track what you have access to at any given time. If you pass the value you are trying to access you have two options, you can create a variable with the assignment of this when it is at the value you want it to be, or you can bind it.
 
 }
+
+Joke {
+
+JavaScript makes me want to flip the table and say “Fuck this shit”
+But I can never be sure what this refers to.
+
+}
