@@ -2,7 +2,7 @@ JavaScript runs with a stack, async is used for processes that are put in a call
 
 Promises is built in to JS as a constructor. To call it you can do the following code.
 
-function resolveAfterSomeTime() {
+`function resolveAfterSomeTime() {
   return new Promise(resolve => {
     setTimeout(() => {
       resolve('resolved');
@@ -17,7 +17,8 @@ async function asyncCall() {
   // expected output: 'resolved'
 }
 
-asyncCall();
+asyncCall();`
+
 (pulled from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
 The promise either is fulfilled, rejected, or pending.
