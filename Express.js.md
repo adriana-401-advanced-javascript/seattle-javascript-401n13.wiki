@@ -1,0 +1,1 @@
+Express is middleware within Node that helps manage navigation between the web, request, response, cycle. It specifically is used for managing the server and the client relationship. It is used for invoking functions and letting them know when to run, it essentially is the one in charge for the server.
