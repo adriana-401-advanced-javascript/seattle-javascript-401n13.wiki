@@ -1,5 +1,3 @@
-Since I have already done this lab, it is important to note 
-
 To build an oauth app you must have the following:
 * Server
 * .env file with:
