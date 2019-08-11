@@ -1,6 +1,6 @@
-Mongoose is a library used for Mongo to be able to run asynchronous functions.
+### Mongoose is a library used for Mongo to be able to run asynchronous functions.
 
-Query middleware is supported for the following Model and Query functions. In query middleware functions, this refers to the query.
+### Query middleware is supported for the following Model and Query functions. In query middleware functions, this refers to the query.
 * count
 * deleteMany
 * deleteOne
@@ -14,8 +14,8 @@ Query middleware is supported for the following Model and Query functions. In qu
 * updateOne
 * updateMany
 
-#Pre
-###Pre middleware functions are executed one after another, when each middleware calls next.
+# Pre
+### Pre middleware functions are executed one after another, when each middleware calls next.
 
 ```
 let schema = new Schema(..);
