@@ -1,0 +1,1 @@
+React is the coolest most amazing front-end interface that I have had the pleasure of working with. Here are some snipets I like.
