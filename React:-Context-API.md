@@ -11,3 +11,13 @@ This creates a Context object. When React renders a component that subscribes to
 
 The `defaultValue` argument is only used when a component does not have a matching Provider above it in the tree. This can be helpful for testing components in isolation without wrapping them. Note: passing `undefined` as a Provider value does not cause consuming components to use `defaultValue`.
 
+##### Context.Provider
+```
+<MyContext.Provider value={/* some value */}>
+```
+
+Every Context object comes with a Provider React component that allows consuming components to subscribe to context changes.
+
+Accepts a `value` prop to be passed to consuming components that are descendants of this Provider. One Provider can be connected to many consumers. Providers can be nested to override values deeper within the tree.
+
+All consumers that are descendants of a Provider will re-render whenever the Provider’s `value` prop changes. The propagation from Provider to its descendant consumers is not subject to the `shouldComponentUpdate` method, so the consumer is updated even when an ancestor component bails out of the update.
